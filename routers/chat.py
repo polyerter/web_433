@@ -42,6 +42,11 @@ async def create_message(data: NewMessage, db: AsyncSession = Depends(get_sessio
     db.add(message)
     await db.commit()
     await db.refresh(message)
+
+    # получать историю сообщений и ответов от LLM
+    # отправлять историю сообщений в функцию llm из файла llm_client.py и получать ответ на основе истории и запроса пользователя
+    # сохранять ответ LLM с ролью assistian в историю сообщений
+
     return message
 
 
