@@ -1,0 +1,8 @@
+fastapi
+openai
+httpx
+sqlalchemy
+uvicorn
+
+sqlalchemy[asyncio]
+aiosqlite
